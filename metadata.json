@@ -1,0 +1,6 @@
+{
+  "name": "RideEasy",
+  "description": "Modern car and bike rental platform to browse, filter, and book curated sedans, SUVs, electric cars, and motorcycles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
